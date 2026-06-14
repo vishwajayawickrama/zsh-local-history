@@ -84,7 +84,7 @@ Choose the method that matches your plugin manager.
 
 ```zsh
 # 1. Clone into your OMZ custom plugins directory
-git clone https://github.com/YOUR_USERNAME/zsh-local-history \
+git clone https://github.com/vishwajayawickrama/zsh-local-history \
     "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/local-history"
 ```
 
@@ -109,7 +109,7 @@ source ~/.zshrc
 
 ```zsh
 # In ~/.zshrc
-zinit light YOUR_USERNAME/zsh-local-history
+zinit light vishwajayawickrama/zsh-local-history
 ```
 
 ---
@@ -118,7 +118,7 @@ zinit light YOUR_USERNAME/zsh-local-history
 
 ```zsh
 # In ~/.zshrc
-antigen bundle YOUR_USERNAME/zsh-local-history
+antigen bundle vishwajayawickrama/zsh-local-history
 ```
 
 ---
@@ -127,7 +127,7 @@ antigen bundle YOUR_USERNAME/zsh-local-history
 
 ```zsh
 # In ~/.zshrc
-zplug "YOUR_USERNAME/zsh-local-history"
+zplug "vishwajayawickrama/zsh-local-history"
 ```
 
 ---
@@ -136,7 +136,7 @@ zplug "YOUR_USERNAME/zsh-local-history"
 
 ```zsh
 # Clone anywhere you like
-git clone https://github.com/YOUR_USERNAME/zsh-local-history \
+git clone https://github.com/vishwajayawickrama/zsh-local-history \
     ~/.zsh/zsh-local-history
 
 # Add to ~/.zshrc
@@ -167,7 +167,7 @@ Press **Alt/Option + ↑**, then **Alt/Option + ↓**, then `Ctrl-C`. You'll see
 2. Click the **Keyboard** tab.
 3. Check **"Use Option as Meta Key"**.
 
-<img alt="macOS Terminal Option as Meta Key setting" width="480" src="https://raw.githubusercontent.com/YOUR_USERNAME/zsh-local-history/main/docs/terminal-app-setup.png">
+<img alt="macOS Terminal Option as Meta Key setting" width="480" src="https://raw.githubusercontent.com/vishwajayawickrama/zsh-local-history/main/docs/terminal-app-setup.png">
 
 > If the screenshot above isn't loading yet, look for the checkbox labelled **"Use Option as Meta key"** in the Keyboard tab of your Terminal profile settings.
 
@@ -179,7 +179,7 @@ Press **Alt/Option + ↑**, then **Alt/Option + ↓**, then `Ctrl-C`. You'll see
 2. Set **Left Option Key** to **`Esc+`**.
 3. Optionally set **Right Option Key** to **`Esc+`** as well.
 
-<img alt="iTerm2 Option key set to Esc+" width="480" src="https://raw.githubusercontent.com/YOUR_USERNAME/zsh-local-history/main/docs/iterm2-setup.png">
+<img alt="iTerm2 Option key set to Esc+" width="480" src="https://raw.githubusercontent.com/vishwajayawickrama/zsh-local-history/main/docs/iterm2-setup.png">
 
 > Look for the **"Left Option Key"** dropdown in the **Keys** tab of your iTerm2 profile.
 
@@ -413,6 +413,6 @@ cd /tmp && echo hello && ls
 
 ## License
 
-MIT © [YOUR_NAME](https://github.com/YOUR_USERNAME)
+MIT © [Vishwa Jayawickrama](https://github.com/vishwajayawickrama)
 
 See [LICENSE](LICENSE) for the full text.
